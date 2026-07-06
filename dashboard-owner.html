@@ -4,26 +4,104 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Raihan Sangkar</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard-owner.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
+
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <ul class="sidebar-menu">
+                <li><a href="#">Dashbord</a></li>
+                <li>Data Produk</li>
+                <li>Data Reseller</li>
+                <li>Laporan Kasir</li>
+            </ul>
+        </aside>
+
+        <header>
             <nav>
-                <div class="grid-container">
-                    <a href="index.html"><img class="nav-logo" src="src/Logo_Raihan_Sangkar_ver.2-removebg-preview.png" alt="Logo Raihan Sangkar">
-                    <ul class="nav-menu"></a>
+                <div class="nav-container">
+                    <div class="nav-logo-wrapper">
+                        <a href="index.html">
+                            <img class="nav-logo" src="src/Logo_Raihan_Sangkar_ver.2-removebg-preview.png" alt="Logo Raihan Sangkar">
+                        </a>
+                    </div>
+
+                    <ul class="nav-menu">
                         <li class="nav-link"><a href="index.html">Beranda</a></li>
                         <li class="nav-link"><a href="paket-kemitraan.html">Paket Kemitraan</a></li>
                         <li class="nav-link"><a href="dashboard-owner.html">Dashbord Owner</a></li>
                     </ul>
 
-                    <a href="login.html"><img class="nav-login" src="src/profile-icon-login-head-icon-vector-removebg-preview.png" alt="login"></a>
+                    <div class="nav-login-wrapper">
+                        <a href="login.html">
+                            <img class="nav-login" src="src/profile-icon-login-head-icon-vector-removebg-preview.png" alt="Login">
+                        </a>
+                    </div>
                 </div>
             </nav>
-    </header>
+        </header>
+
+        <main class="main-content">
+            <div class="stats-container">
+                <div class="stats-card">
+                    <h3>Penjualan</h3>
+                    <p>Rp5.000.000</p>
+                </div>
+
+                <div class="stats-card">
+                    <h3>Produk Terjual</h3>
+                    <p>15 Pcs</p>
+                </div>
+
+                <div class="stats-card">
+                    <h3>Reseller</h3>
+                    <p>42 Mitra</p>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <h2>Riwayat Transaksi</h2>
+                <table class="table-transaksi">
+                    <thead>
+                        <tr>
+                            <td>ID</td>
+                            <td>Pelanggan</td>
+                            <td>Produk</td>
+                            <td>Total</td>
+                        </tr>
+                    </thead>
+                    
+                    <tbody>
+                        <tr>
+                            <td>#01</td>
+                            <td>Budi</td>
+                            <td>Kandang Kucing</td>
+                            <td>Rp100.000</td>
+                        </tr>
+
+                        <tr>
+                            <td>#02</td>
+                            <td>Risky</td>
+                            <td>Kandang Anjing</td>
+                            <td>Rp230.000</td>
+                        </tr>
+
+                        <tr>
+                            <td>#03</td>
+                            <td>Abdul Muhidin</td>
+                            <td>Kandang Kelinci</td>
+                            <td>Rp150.000</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    
     
     <main>
     </main>
